@@ -1,0 +1,286 @@
+/* ========== FONT & RESET ========== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  background-color: #F5F2FF;
+  color: #212121;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #F5F2FF;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem; /* Mengurangi jarak antar item navigasi */
+  border-bottom: 1px solid #E5E5E5;
+  z-index: 10;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #212121;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #6F56E8;
+}
+
+/* ========== HERO SECTION ========== */
+#hero {
+  background-color: #F5F2FF;
+  padding: 40px 5%; /* Mengurangi padding atas */
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-text {
+  flex: 1 1 55%;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #212121;
+  line-height: 1.3;
+  margin-bottom: 10px;
+  margin-top: 0; /* Memastikan tidak ada margin-top default yang besar */
+}
+
+.hero-text h1 span {
+  font-weight: bold;
+}
+
+.subjudul {
+  font-size: 1.1rem;
+  color: #555555;
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  flex: 1 1 35%;
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========== SELECTOR ========== */
+.selector {
+  margin: 20px 0;
+}
+
+.gender-options, .hubungan-options {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.gender-btn,
+.hubungan-btn:hover {
+  background-color: rgba(111, 86, 232, 0.1);
+  border-color: #6F56E8;
+}
+
+.hubungan-btn,
+.program-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: 2px solid #6F56E8;
+  border-radius: 25px;
+  background: #ffffff;
+  color: #6F56E8;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.gender-btn.active,
+.hubungan-btn.active,
+.program-btn.active,
+.program-btn:hover {
+  background-color: #6F56E8;
+  color: #ffffff;
+}
+
+#telusuri-btn {
+  margin-top: 30px;
+  padding: 14px 30px;
+  font-size: 1.1rem;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#telusuri-btn:hover {
+  background-color: #212121;
+}
+
+/* ========== SECTION LAYOUT ========== */
+.section {
+  min-height: 100vh; /* agar setiap section isi satu layar penuh */
+  display: none;     /* semua section disembunyikan dulu */
+  flex-direction: column;
+  justify-content: center;
+  /* HAPUS align-items: center; agar konten tidak terpusat sebagai blok */
+  /* align-items: center; */
+  padding: 80px 5%;
+  background-color: #F5F2FF;
+  transition: opacity 0.5s ease;
+}
+
+.section.show {
+  display: flex;
+}
+
+.section-title {
+  font-size: 2rem;
+  text-align: center; /* Tetap pertahankan judul di tengah */
+  margin-bottom: 40px;
+  color: #212121;
+}
+
+.section-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  /* Tambahkan text-align: left; di sini untuk meratakan teks di dalamnya */
+  text-align: left;
+  /* Pastikan section-container mengambil lebar penuh yang tersedia */
+  width: 100%;
+}
+
+/* Pastikan elemen teks di dalam section-container juga rata kiri */
+.section-container p,
+.section-container ul,
+.section-container ol {
+  text-align: left;
+  margin-left: 0; /* Hapus margin kiri default untuk list jika ada */
+}
+
+/* ========== LAYOUT: 3 COLUMNS ========== */
+.layout-flex.three-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.program-column,
+.artikel-column,
+.explore-column {
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+/* MINI TOP MENU STYLE */
+.mini-nav {
+  padding: 10px 5%;
+  background-color: #F5F2FF;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.mini-nav .three-columns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+
+.mini-nav-btn {
+  background: none;
+  border: none;
+  color: #212121;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+  padding: 5px 10px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.mini-nav-btn:hover {
+  color: #6F56E8;
+  background-color: rgba(111, 86, 232, 0.1);
+}
+
+/* Dropdown Program */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #F5F2FF;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 0.5rem;
+  z-index: 1;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.deskripsi-pembuka {
+  margin: 20px 0;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  text-align: left; /* Pastikan ini juga rata kiri */
+}
+
+@media (max-width: 768px) {
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+  }
+
+  .hero-image img {
+    max-width: 240px;
+  }
+}
+
+.section-subjudul {
+  display: block;
+  font-size: 1.25rem; /* lebih kecil dari h2 utama */
+  font-weight: 600;    /* tebal */
+  color: #212121;
+  margin-top: 8px;
+}
+
+.section {
+  display: none;
+}
+
+.section.show {
+  display: block;
+}

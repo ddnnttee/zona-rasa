@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zona Rasa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ <!-- MINI NAVIGATION -->
+<div class="mini-nav">
+  <div class="section-container three-columns">
+    <div class="explore-column">
+      <button class="mini-nav-btn" id="explore-btn">Explore</button>
+    </div>
+    <div class="program-column dropdown">
+      <button class="mini-nav-btn" id="program-btn">Program</button>
+      <div class="dropdown-content">
+        <button class="program-btn" data-section="hts">HTS</button>
+        <button class="program-btn" data-section="situationship">Situationship</button>
+        <button class="program-btn" data-section="fwb">FWB</button>
+        <button class="program-btn" data-section="pacaran">Pacaran</button>
+      </div>
+    </div>
+    <div class="artikel-column">
+      <button class="mini-nav-btn" id="artikel-btn">Artikel</button>
+    </div>
+  </div>
+</div>
+
+  <!-- HERO SECTION (SLIDE 1+2) -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Zona Rasa:<br><span>Ketika Status Tak Lagi Jadi Patokan</span></h1>
+        <p class="subjudul">Tempat Aman untuk Memahami, Menerima,<br>dan Berdamai dengan Relasi Abu-Abu</p>
+        <div class="deskripsi-pembuka">
+          <p>Zona Rasa hadir sebagai ruang reflektif yang mencoba menjawab fenomena hubungan abu-abu di kalangan remaja dan mahasiswa. Lewat pendekatan interaktif, kami mengajak kamu menelusuri HTS, Situationship, FWB, hingga Pacaran dari sisi data dan perasaan.</p>
+          <p>Dengan membaca ini, kamu sedang menapaki zona: zona yang tidak hitam, tidak putih, tapi punya cerita.</p>
+        </div>
+
+
+        <!-- Jenis Hubungan -->
+        <div class="selector">
+          <h3>Jenis Hubungan</h3>
+          <div class="hubungan-options">
+            <button class="hubungan-btn" data-target="hts">HTS</button>
+            <button class="hubungan-btn" data-target="situationship">Situationship</button>
+            <button class="hubungan-btn" data-target="fwb">FWB</button>
+            <button class="hubungan-btn" data-target="pacaran">Pacaran</button>
+          </div>
+        </div>
+
+        <button id="telusuri-btn">Telusuri Zona</button>
+      </div>
+      <div class="hero-image">
+        <img src="assets/ilustrasi-heroooo.png" alt="Ilustrasi Relasi Retak" />
+    </div>
+  </div>
+</section>
+
+  <!-- SECTION HTS -->
+<section id="hts" class="section section-container">
+  <h2 class="section-title">
+    HTS: Hubungan Tanpa Status
+    <br />
+    <span class="section-subjudul">Antara Status dan Rasa: Realita HTS di Kalangan Remaja</span>
+  </h2>
+
+  <!-- Slide: Pembuka -->
+  <div class="hts-block">
+    <p>HTS alias Hubungan Tanpa Status—pernah dengar istilah ini? Bukan pacaran, tapi juga bukan sekadar teman. Di era digital ini, HTS menjadi fenomena yang lumrah di kalangan remaja dan mahasiswa. Tapi, seberapa dalam sebenarnya dampaknya terhadap perasaan dan kesehatan mental mereka?</p>
+  </div>
+
+  <!-- Slide: Statistik Responden -->
+  <div class="hts-block highlight">
+    <h3>Profil Singkat Responden:</h3>
+    <ul>
+      <li>69,4% adalah perempuan</li>
+      <li>30,6% adalah laki-laki</li>
+      <li>75% berada pada rentang usia 20–22 tahun</li>
+      <li>97,2% merupakan mahasiswa aktif</li>
+    </ul>
+    <p>Angka ini menunjukkan bahwa HTS paling banyak dialami oleh perempuan muda di usia kuliah, yang sedang berada di fase eksplorasi hubungan dan jati diri.</p>
+  </div>
+
+  <!-- Slide: Alasan Memilih HTS -->
+  <div class="hts-block">
+    <h3>HTS, Pacaran Rasa Teman atau Teman Rasa Pacar?</h3>
+    <p>Sebanyak 90,3% responden mengaku pernah atau sedang menjalani HTS. Tapi kenapa sih mereka memilih jalan "abu-abu" ini?</p>
+    <ul>
+      <li>Ingin dekat tanpa beban status (27,8%)</li>
+      <li>Merasa hubungan pacaran terlalu mengikat (20,8%)</li>
+      <li>Tidak siap menjalin hubungan serius (19,4%)</li>
+      <li>Takut akan komitmen (18,1%)</li>
+      <li>Ikut-ikutan tren (6,9%)</li>
+    </ul>
+    <p>Menariknya, beberapa juga menjawab bahwa mereka “nggak sadar udah HTS-an,” alias semuanya mengalir begitu saja.</p>
+  </div>
+
+  <!-- Slide: Kenyamanan HTS -->
+  <div class="hts-block">
+    <h3>Nyaman Tapi Bingung: Seberapa Nyaman Mereka?</h3>
+    <p>Ketika diminta menilai kenyamanan menjalani HTS dari skala 1 (tidak nyaman) hingga 5 (sangat nyaman), hasilnya:</p>
+    <ul>
+      <li>Skor 3 (30,6%) dan 4 (34,7%) mendominasi</li>
+      <li>Skor 5 (sangat nyaman): 15,3%</li>
+      <li>Skor 1 (tidak nyaman): 5,6%</li>
+    </ul>
+    <p>Jadi, bisa dibilang mayoritas merasa cukup nyaman, namun tetap menyimpan keraguan.</p>
+  </div>
+
+  <!-- Slide: Fase Asing -->
+  <div class="hts-block highlight">
+    <h3>Fase Asing dan Dampaknya</h3>
+    <p>Sebanyak 66,7% responden mengaku pasangannya pernah berubah sikap selama HTS. Perubahan ini kerap memunculkan fase asing yang bikin:</p>
+    <ul>
+      <li>Bingung</li>
+      <li>Cuek</li>
+      <li>Overthinking</li>
+      <li>Bahkan, sedih dan menarik diri</li>
+    </ul>
+  </div>
+
+  <!-- Slide: Dampak Kesehatan Mental -->
+  <div class="hts-block">
+    <h3>Bagaimana dengan Kesehatan Mental?</h3>
+    <p>Hasil survei menunjukkan:</p>
+    <ul>
+      <li>44,4% menyatakan HTS sangat mempengaruhi kesehatan mental mereka</li>
+      <li>41,7% merasa dampaknya ringan</li>
+      <li>13,9% mengaku tidak terpengaruh</li>
+    </ul>
+    <p>Gejala yang dirasakan antara lain:</p>
+    <ul>
+      <li>Kehilangan semangat</li>
+      <li>Cemas/gelisah</li>
+      <li>Sulit tidur</li>
+      <li>Menarik diri dari pergaulan</li>
+      <li>Sering menangis</li>
+    </ul>
+  </div>
+
+  <!-- Slide: Kesimpulan -->
+  <div class="hts-block">
+    <h3>Kesimpulan: HTS itu Real, dan Dampaknya Juga Nyata.</h3>
+    <p>HTS bukan cuma tentang kebebasan dari komitmen, tapi juga tentang kebingungan, ketidakpastian, dan potensi luka emosional.</p>
+    <p>Maka dari itu, yuk mulai lebih terbuka terhadap edukasi soal hubungan sehat. Karena mencintai orang lain itu penting, tapi mencintai diri sendiri jauh lebih utama.</p>
+    <blockquote><strong>"Kalau belum siap, jangan mulai. Kalau sudah mulai, komunikasikan. Dan kalau sakit, jangan pura-pura kuat."</strong></blockquote>
+  </div>
+</section>
+
+
+
+  <!-- SECTION SITUATIONSHIP -->
+  <section id="situationship" class="section section-container">
+    <h2 class="section-title">
+  Situationship: Ambigu di Tengah Kedekatan
+  <br />
+  <span class="section-subjudul">Ketika Dekat Tak Berarti Jelas</span>
+</h2>
+
+    <!-- Slide 9: Kenapa Banyak yang Terjebak -->
+  <div class="hts-block">
+    <h3>Kenapa Banyak yang Terjebak di Situationship?</h3>
+    <p>
+      Ada banyak alasan kenapa seseorang memilih (atau tanpa sadar masuk) ke dalam situationship:
+    </p>
+    <ul>
+      <li>Takut komitmen atau trauma masa lalu</li>
+      <li>Baru putus dan belum siap hubungan serius</li>
+      <li>Masih mencari kenyamanan dan kesesuaian</li>
+      <li>Ingin ditemani tapi enggan terikat</li>
+      <li>Takut kehilangan jika membahas status</li>
+    </ul>
+    <p>
+      Beberapa merasa nyaman karena tidak ada tekanan. Tapi banyak juga yang akhirnya merasa terombang-ambing.
+    </p>
+  </div>
+
+  <!-- Slide 10: Zona Abu-Abu -->
+  <div class="hts-block highlight">
+    <h3>Situationship = Zona Abu-abu</h3>
+    <p>
+      Hubungan ini seringkali terasa manis di awal, tapi lama-lama jadi membingungkan. Kamu merasa dekat, tapi nggak bisa mengklaim. Kamu merasa cemburu, tapi nggak punya hak. Kamu ingin kejelasan, tapi takut kehilangan.
+    </p>
+    <p><strong>Tanda-tanda kamu berada di situationship:</strong></p>
+    <ul>
+      <li>Sering bersama, tapi nggak pernah membicarakan status</li>
+      <li>Hubungan terasa stagnan, nggak berkembang</li>
+      <li>Bingung memperkenalkan dia ke orang lain: teman atau pacar?</li>
+      <li>Cemburu atau sedih tapi terpaksa memendam</li>
+      <li>Takut membahas arah hubungan karena takut merusak suasana</li>
+    </ul>
+  </div>
+
+  <!-- Slide 11: Dampak Emosional -->
+  <div class="hts-block">
+    <h3>Dampak Emosional Situationship</h3>
+    <p>
+      Situationship nggak cuma bikin bingung, tapi juga bisa mengganggu kesehatan mental jika terlalu lama dijalani:
+    </p>
+    <ul>
+      <li>Overthinking: “Sebenernya kita ini apa, sih?”</li>
+      <li>Rasa tidak dihargai atau dianggap</li>
+      <li>Menurunnya kepercayaan diri</li>
+      <li>Kecemasan dan rasa tidak aman</li>
+      <li>Emosi yang naik turun dan sulit dikontrol</li>
+    </ul>
+    <blockquote><strong>“Yang paling menyakitkan bukan ditolak, tapi digantung tanpa kejelasan.”</strong></blockquote>
+  </div>
+
+  <!-- Slide 12: Solusi -->
+  <div class="hts-block highlight">
+    <h3>Apakah Situationship Bisa Diatasi?</h3>
+    <p>
+      Bisa, tapi perlu keberanian dan komunikasi terbuka. Beberapa langkah yang bisa kamu ambil:
+    </p>
+    <ul>
+      <li>Berani bertanya: “Kita ini sebenarnya ke mana?”</li>
+      <li>Tetapkan batasan emosional dan fisik</li>
+      <li>Jujur terhadap perasaan diri sendiri</li>
+      <li>Siap menerima apapun jawabannya—termasuk jika harus mundur</li>
+    </ul>
+  </div>
+
+  <!-- Slide 13: Penutup -->
+  <div class="hts-block">
+    <h3>Layak untuk Hubungan yang Jelas</h3>
+    <p>
+      Situationship bukanlah hubungan yang salah, tapi jika dibiarkan tanpa arah, bisa menjadi jebakan emosional. Kamu layak mendapatkan hubungan yang jelas, sehat, dan saling menghargai.
+    </p>
+    <blockquote><strong>“Lebih baik terluka karena kejujuran, daripada terus berharap dalam ketidakpastian.”</strong></blockquote>
+  </div>
+</section>
+
+
+  <!-- SECTION FWB -->
+<section id="fwb" class="section section-container">
+  <h2 class="section-title">
+    FWB: Friends With Benefits
+    <br />
+    <span class="section-subjudul">Antara Kenyamanan dan Batasan</span>
+  </h2>
+
+  <!-- Slide 1: Pengantar -->
+  <div class="hts-block">
+    <h3>FWB: Ketika Persahabatan Menjadi Rumit</h3>
+    <p>
+      FWB adalah hubungan dua orang yang berteman namun juga terlibat secara fisik—tanpa embel-embel cinta atau komitmen. Bagi sebagian orang, ini solusi “praktis” untuk kebutuhan emosional dan fisik tanpa drama.
+    </p>
+    <p><strong>Alasan mereka memilih FWB antara lain:</strong></p>
+    <ul>
+      <li>Ingin dekat tanpa tekanan komitmen</li>
+      <li>Baru putus dan belum siap hubungan baru</li>
+      <li>Merasa aman dengan teman sendiri</li>
+      <li>Sekadar coba-coba atau ikut tren</li>
+      <li>Takut patah hati karena hubungan serius</li>
+    </ul>
+    <p>Namun, seiring waktu, hubungan ini tak selalu bisa diatur seperti rencana awal.</p>
+  </div>
+
+  <!-- Slide 2: Realita -->
+  <div class="hts-block highlight">
+    <h3>FWB: Bebas Tapi Tak Selalu Bahagia</h3>
+    <p>Banyak yang awalnya berpikir FWB = no drama. Tapi faktanya, banyak yang terjebak:</p>
+    <ul>
+      <li>“Aku bilang aku kuat, tapi diam-diam baper sendiri.”</li>
+      <li>Salah satu mulai berharap lebih</li>
+      <li>Cemburu tapi nggak punya hak</li>
+      <li>Jadi saling menjauh saat perasaan tak sejalan</li>
+    </ul>
+    <p>Hubungan ini sering berujung abu-abu. Nggak jelas arahnya, tapi terlalu dekat untuk disebut teman biasa.</p>
+  </div>
+
+  <!-- Slide 3: Dampak Emosional -->
+  <div class="hts-block">
+    <h3>Dampak Emosional yang Sering Diabaikan</h3>
+    <p>
+      Mungkin FWB terlihat kasual dari luar, tapi secara psikologis bisa meninggalkan jejak mendalam, terutama jika dijalani tanpa kesiapan mental.
+    </p>
+    <p><strong>Dampak umum yang dialami:</strong></p>
+    <ul>
+      <li>Overthinking dan galau berkepanjangan</li>
+      <li>Merasa kosong setelah ‘momen’ selesai</li>
+      <li>Gangguan tidur dan kecemasan</li>
+      <li>Rasa rendah diri & mempertanyakan nilai diri</li>
+    </ul>
+    <blockquote><strong>“FWB itu nggak selalu salah, tapi nggak semua orang sanggup.”</strong></blockquote>
+  </div>
+
+  <!-- Slide 4: Saran & Kesimpulan -->
+  <div class="hts-block highlight">
+    <h3>FWB Bisa Sehat, Asal…</h3>
+    <p>
+      Ada juga yang berhasil menjalani FWB tanpa luka: dengan batasan, komunikasi, dan kesepakatan dari awal. Tapi ini jarang terjadi, karena emosi manusia nggak sesimpel skrip drama.
+    </p>
+    <p><strong>Sebelum memutuskan menjalani FWB:</strong></p>
+    <ul>
+      <li>Tanya dirimu sendiri: siap atau cuma ikut-ikutan?</li>
+      <li>Jangan abaikan perasaanmu demi validasi orang lain</li>
+      <li>Sadari bahwa tubuhmu dan hatimu sama pentingnya</li>
+    </ul>
+    <p><strong>Pilihan Ada di Tanganmu!</strong> FWB bisa terasa menyenangkan, tapi juga bisa menguras emosi. Hubungan apa pun—dengan atau tanpa status—akan selalu membawa risiko. Yang penting, kamu tahu batasanmu dan berani bicara jujur pada diri sendiri.</p>
+    <blockquote><strong>“Cinta boleh rumit, tapi dirimu nggak harus ikut rumit juga.”</strong></blockquote>
+  </div>
+</section>
+
+
+
+  <!-- SECTION PACARAN -->
+<section id="pacaran" class="section section-container">
+  <h2 class="section-title">
+    Pacaran: Cinta, Tantangan, dan Pertumbuhan
+    <br />
+    <span class="section-subjudul">Menjalin Hubungan Sehat di Era Modern</span>
+  </h2>
+
+  <!-- Slide 1: Pengantar -->
+  <div class="hts-block">
+    <p>
+      Bagi sebagian besar remaja dan dewasa muda, pacaran adalah salah satu bentuk eksplorasi cinta dan kedekatan emosional. Tapi di era serba cepat dan penuh distraksi seperti sekarang, pacaran nggak lagi sesederhana “jadian dan bahagia selamanya.” Banyak yang mulai mempertanyakan: pacaran itu penting nggak sih? Atau cuma bikin stres?
+    </p>
+  </div>
+
+  <!-- Slide 2: Alasan -->
+  <div class="hts-block highlight">
+    <h3>Kenapa Orang Memilih Pacaran?</h3>
+    <ul>
+      <li>Ingin berbagi cerita dan hidup dengan seseorang</li>
+      <li>Merasakan cinta dan kasih sayang yang lebih dalam</li>
+      <li>Menjalani fase pencarian pasangan hidup</li>
+      <li>Mengikuti norma sosial atau tekanan lingkungan</li>
+      <li>Belajar mengenal diri dan orang lain lebih baik</li>
+    </ul>
+    <p>Pacaran bisa menjadi cara positif untuk tumbuh dan belajar, selama dijalani dengan kesadaran dan saling menghormati.</p>
+  </div>
+
+  <!-- Slide 3: Tantangan -->
+  <div class="hts-block">
+    <h3>Tantangan Pacaran Zaman Sekarang</h3>
+    <ul>
+      <li>Media sosial: Bisa mempererat, tapi juga memicu rasa insecure dan cemburu</li>
+      <li>Standar hubungan yang toxic: Banyak yang menyamakan cinta dengan posesif atau manipulatif</li>
+      <li>Kurangnya edukasi soal relasi sehat</li>
+      <li>Perbedaan ekspektasi antara pasangan</li>
+      <li>Komunikasi yang sering terhambat atau salah paham</li>
+    </ul>
+    <blockquote><strong>“Kadang kita sibuk cari pasangan yang ideal, tapi lupa belajar jadi pasangan yang sehat.”</strong></blockquote>
+  </div>
+
+  <!-- Slide 4: Pacaran Sehat -->
+  <div class="hts-block highlight">
+    <h3>Ciri-ciri Pacaran Sehat</h3>
+    <ul>
+      <li>Komunikasi terbuka dan jujur</li>
+      <li>Saling menghargai batasan dan ruang pribadi</li>
+      <li>Ada rasa saling percaya, bukan curiga berlebihan</li>
+      <li>Mampu menyelesaikan konflik tanpa menyakiti</li>
+      <li>Tidak menggantungkan kebahagiaan sepenuhnya pada pasangan</li>
+    </ul>
+  </div>
+
+  <!-- Slide 5: Dampak -->
+  <div class="hts-block">
+    <h3>Dampak Positif & Negatif</h3>
+    <p><strong>Dampak positif pacaran sehat:</strong></p>
+    <ul>
+      <li>Meningkatkan empati dan kedewasaan emosional</li>
+      <li>Memberi dukungan saat menghadapi stres</li>
+      <li>Menumbuhkan kepercayaan diri</li>
+      <li>Belajar membangun komitmen dan kerja sama</li>
+    </ul>
+    <p><strong>Tapi jika dijalani secara tidak sehat, bisa menimbulkan:</strong></p>
+    <ul>
+      <li>Gangguan emosi dan mental</li>
+      <li>Rasa tidak aman dan ketergantungan berlebihan</li>
+      <li>Luka batin yang berkepanjangan</li>
+    </ul>
+  </div>
+
+  <!-- Slide 6: Tips -->
+  <div class="hts-block highlight">
+    <h3>Tips Pacaran Sehat</h3>
+    <ul>
+      <li>Jangan buru-buru, kenali dulu dengan baik</li>
+      <li>Komunikasi itu kunci, jangan mengandalkan kode-kode</li>
+      <li>Hargai batasan: emosional, fisik, dan waktu</li>
+      <li>Jangan kehilangan diri sendiri saat mencintai orang lain</li>
+      <li>Evaluasi hubungan secara berkala: kamu bahagia nggak?</li>
+    </ul>
+    <p><strong>Cinta Butuh Arah, Bukan Sekadar Rasa</strong></p>
+    <p>Pacaran bukan sekedar status atau eksistensi sosial. Ini soal dua orang yang saling belajar dan bertumbuh. Jadi, sebelum menjalin hubungan, pastikan kamu siap bukan cuma untuk mencintai, tapi juga dihargai dan tumbuh bersama.</p>
+    <blockquote><strong>“Jangan hanya mencari seseorang yang membuatmu jatuh cinta. Carilah seseorang yang membuatmu merasa aman, utuh, dan dihargai.”</strong></blockquote>
+  </div>
+</section>
+
+<!-- SECTION ARTIKEL -->
+<section id="artikel" class="section section-container">
+  <h2 class="section-title">
+    Artikel: Memahami Ragam Hubungan Modern
+    <br />
+    <span class="section-subjudul">HTS, Situationship, FWB, dan Pacaran dalam Perspektif Emosional</span>
+  </h2>
+
+  <div class="hts-block">
+    <p>Di era modern, dinamika hubungan antar manusia, terutama di kalangan remaja dan dewasa muda, semakin kompleks. Jika dulu hubungan hanya sebatas "jadian" atau "putus", kini muncul istilah-istilah baru seperti HTS, Situationship, hingga FWB. Apa sebenarnya arti dari istilah-istilah ini? Apa bedanya? Dan apa dampaknya terhadap kesehatan mental dan emosional seseorang?</p>
+  </div>
+
+  <!-- HTS -->
+  <div class="hts-block highlight">
+    <h3>1. HTS (Hubungan Tanpa Status)</h3>
+    <p><strong>HTS</strong> adalah hubungan antara dua orang yang secara emosional dekat, sering berperilaku seperti pasangan, namun tidak ada komitmen atau pengakuan resmi sebagai pacar.</p>
+    <p><strong>🟡 Ciri-ciri HTS:</strong></p>
+    <ul>
+      <li>Saling perhatian, tetapi tidak pernah "resmi" jadian.</li>
+      <li>Tidak ada kejelasan arah hubungan.</li>
+      <li>Salah satu atau kedua pihak enggan memberi label hubungan.</li>
+    </ul>
+    <p><strong>🟡 Risiko HTS:</strong></p>
+    <ul>
+      <li>Menimbulkan kebingungan emosional.</li>
+      <li>Membuka peluang sakit hati jika salah satu jatuh cinta lebih dulu.</li>
+      <li>Rentan terhadap kecemburuan, tanpa "hak" untuk marah.</li>
+    </ul>
+  </div>
+
+  <!-- Situationship -->
+  <div class="hts-block">
+    <h3>2. Situationship</h3>
+    <p><strong>Situationship</strong> mirip dengan HTS, tetapi lebih longgar lagi. Ini adalah hubungan yang berada di "antara" pertemanan dan pacaran, tanpa definisi atau komitmen yang jelas.</p>
+    <p><strong>🟢 Ciri-ciri Situationship:</strong></p>
+    <ul>
+      <li>Hubungan "ngalir aja" tanpa diskusi status.</li>
+      <li>Bisa saja disertai kedekatan fisik atau emosional, tapi tetap tanpa arah jelas.</li>
+      <li>Biasanya terjadi karena ketakutan akan komitmen atau ketidakpastian perasaan.</li>
+    </ul>
+    <p><strong>🟢 Dampak Situationship:</strong></p>
+    <ul>
+      <li>Ketidakpastian jangka panjang bisa mengganggu kestabilan emosional.</li>
+      <li>Sulit untuk menentukan batasan dan ekspektasi.</li>
+    </ul>
+  </div>
+
+  <!-- FWB -->
+  <div class="hts-block highlight">
+    <h3>3. FWB (Friends with Benefits)</h3>
+    <p><strong>FWB</strong> adalah hubungan antara dua orang yang berteman namun juga melakukan aktivitas seksual, tanpa komitmen romantis.</p>
+    <p><strong>🔴 Ciri-ciri FWB:</strong></p>
+    <ul>
+      <li>Hubungan berbasis kesepakatan fisik, bukan cinta.</li>
+      <li>Tidak melibatkan rasa cemburu atau harapan jangka panjang (secara teori).</li>
+      <li>Kedekatan emosional seminimal mungkin, fokus pada “manfaat”.</li>
+    </ul>
+    <p><strong>🔴 Risiko FWB:</strong></p>
+    <ul>
+      <li>Salah satu pihak bisa mulai memiliki perasaan, dan itu rumit.</li>
+      <li>Rentan terhadap konflik dan rasa bersalah.</li>
+      <li>Dapat berdampak pada citra diri dan kepercayaan dalam hubungan jangka panjang.</li>
+    </ul>
+  </div>
+
+  <!-- Pacaran -->
+  <div class="hts-block">
+    <h3>4. Pacaran</h3>
+    <p><strong>Pacaran</strong> adalah hubungan romantis yang biasanya disertai komitmen, eksklusivitas, dan tujuan untuk saling mengenal lebih dalam.</p>
+    <p><strong>💚 Ciri-ciri Pacaran Sehat:</strong></p>
+    <ul>
+      <li>Ada komitmen dan komunikasi yang jelas.</li>
+      <li>Terbuka tentang perasaan dan harapan masing-masing.</li>
+      <li>Saling menghormati batasan dan mendukung perkembangan pribadi.</li>
+    </ul>
+    <p><strong>💚 Keuntungan Pacaran Sehat:</strong></p>
+    <ul>
+      <li>Membantu membentuk kematangan emosional.</li>
+      <li>Memberikan rasa aman dan stabil.</li>
+      <li>Membuka ruang untuk tumbuh bersama.</li>
+    </ul>
+  </div>
+
+  <!-- Kesimpulan -->
+  <div class="hts-block highlight">
+    <h3>Kesimpulan: Mana yang Sehat untukmu?</h3>
+    <p>Tidak semua hubungan tanpa status itu salah, dan tidak semua pacaran itu sehat. Yang terpenting adalah bagaimana kamu dan pasanganmu:</p>
+    <ul>
+      <li>Saling jujur dan terbuka.</li>
+      <li>Memahami batasan masing-masing.</li>
+      <li>Menghindari hubungan yang penuh abu-abu jika kamu tidak siap dengan risikonya.</li>
+    </ul>
+    <p>Jika kamu merasa cemas, bingung, atau terluka karena tipe hubungan yang sedang kamu jalani, itu tandanya kamu perlu mengevaluasi ulang. Jangan takut untuk mencari kejelasan. Karena pada akhirnya, hubungan yang sehat adalah hubungan yang membuatmu tenang, bukan terus menerus bertanya.</p>
+    <p><strong>✍️ Ditulis oleh: [Dantee]</strong><br />
+    📌 Untuk kamu yang sedang bimbang dalam hubungan, jangan ragu untuk konsultasi dengan ahli atau bercerita ke orang yang kamu percaya.</p>
+  </div>
+
+  <!-- Penjelasan General -->
+  <div class="hts-block">
+    <h3>📊 Penjelasan Umum</h3>
+    <ul>
+      <li><strong>Kejelasan Hubungan & Komitmen</strong> tertinggi ada di <strong>Pacaran</strong>, dan terendah pada <strong>FWB</strong>.</li>
+      <li><strong>Risiko Emosional</strong> tertinggi ada pada <strong>FWB dan HTS</strong>, karena ketidakjelasan status seringkali memicu sakit hati.</li>
+      <li><strong>Situationship</strong> berada di tengah-tengah, mirip HTS tetapi lebih ambigu.</li>
+      <li><strong>Pacaran sehat</strong> menampilkan keseimbangan di semua aspek, meskipun tetap memerlukan komunikasi dan komitmen nyata.</li>
+    </ul>
+  </div>
+</section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
